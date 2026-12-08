@@ -5,6 +5,7 @@ summary: A bust of Julius Caesar that doubles as a pen and pencil holder, printe
 draft: true
 reading_time: false
 show_date: false
+show_date_updated: false
 
 # Featured image: `featured.png` in this folder (background removed).
 image:
