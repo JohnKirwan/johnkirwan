@@ -305,7 +305,7 @@ software:
     summary: CRAN R package and Shiny app for circular-arena tracking data; imports from DeepLabCut, SLEAP, EthoVision and other trackers, circular statistics and figures
   - name: luxR
     url: https://github.com/JohnKirwan/luxR
-    summary: R package and Shiny app for modelling underwater light environments, photoreceptor excitation and visual contrast
+    summary: CRAN R package and Shiny app for modelling underwater light environments, photoreceptor excitation and visual contrast
 
 bio: |-
   Computational biologist and data scientist with a track record of applying machine

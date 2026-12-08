@@ -2,7 +2,7 @@
 title: Caesar Bust Pen Holder
 date: '2026-12-08'
 summary: A bust of Julius Caesar that doubles as a pen and pencil holder, printed in marble-effect filament.
-draft: true
+draft: false
 reading_time: false
 show_date: false
 show_date_updated: false
