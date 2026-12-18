@@ -66,6 +66,7 @@ sections:
         Jerlov table covers eight optical water types from 350–700 nm.
 
         [📖 Documentation](https://johnkirwan.github.io/luxR/) ·
+        [📦 CRAN](https://CRAN.R-project.org/package=luxR) ·
         [💻 Source on GitHub](https://github.com/JohnKirwan/luxR) ·
         [🚀 Open the app in a new tab](https://johnkirwan.github.io/luxR/app/)
 
