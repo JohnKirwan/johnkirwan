@@ -1,10 +1,10 @@
 ---
 title: "Uncertainty Quantification for Deep Regression using Contextualised Normalizing Flows"
-date: '2026-01-01'
+date: '2025-12-01'
 aliases:
-  - /publication/sosa-uncertainty-quantification-2025/
+  - /publication/sosa-uncertainty-quantification-2026/
 publication_types: ["paper-conference"]
-publication: "The Thirty-ninth Annual Conference on Neural Information Processing Systems"
+publication: '*Advances in Neural Information Processing Systems* 38 (NeurIPS 2025)'
 authors:
 - Adriel Sosa Marco
 - John D. Kirwan
